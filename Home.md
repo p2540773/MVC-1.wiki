@@ -1,5 +1,5 @@
 My new page (Future team)
-my role for MVC project is System analyst, and I will be responsible for  diagrams.
+my role for MVC project is System analyst, and I will be responsible for  diagrams and modelling.
 There are different phases of the project
 1.we will determine the final end of the project
 2.system modelling
